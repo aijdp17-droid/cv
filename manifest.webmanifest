@@ -1,0 +1,9 @@
+{
+  "name": "Mini Caisse",
+  "short_name": "Mini Caisse",
+  "description": "Mini Caisse by Mini Miracle — caisse, stock, commandes et boutique en ligne",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F5F1",
+  "theme_color": "#0B6E4F"
+}
